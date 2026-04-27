@@ -1,0 +1,17 @@
+C:\Users\CL3-PC13\source\repos\Dashboard_Project\Dashboard_Project\bin\Debug\net8.0-windows\Dashboard_Project.exe
+C:\Users\CL3-PC13\source\repos\Dashboard_Project\Dashboard_Project\bin\Debug\net8.0-windows\Dashboard_Project.deps.json
+C:\Users\CL3-PC13\source\repos\Dashboard_Project\Dashboard_Project\bin\Debug\net8.0-windows\Dashboard_Project.runtimeconfig.json
+C:\Users\CL3-PC13\source\repos\Dashboard_Project\Dashboard_Project\bin\Debug\net8.0-windows\Dashboard_Project.dll
+C:\Users\CL3-PC13\source\repos\Dashboard_Project\Dashboard_Project\bin\Debug\net8.0-windows\Dashboard_Project.pdb
+C:\Users\CL3-PC13\source\repos\Dashboard_Project\Dashboard_Project\obj\Debug\net8.0-windows\Dashboard_Project.LogIn.resources
+C:\Users\CL3-PC13\source\repos\Dashboard_Project\Dashboard_Project\obj\Debug\net8.0-windows\Dashboard_Project.Properties.Resources.resources
+C:\Users\CL3-PC13\source\repos\Dashboard_Project\Dashboard_Project\obj\Debug\net8.0-windows\Dashboard_Project.csproj.GenerateResource.cache
+C:\Users\CL3-PC13\source\repos\Dashboard_Project\Dashboard_Project\obj\Debug\net8.0-windows\Dashboard_Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CL3-PC13\source\repos\Dashboard_Project\Dashboard_Project\obj\Debug\net8.0-windows\Dashboard_Project.AssemblyInfoInputs.cache
+C:\Users\CL3-PC13\source\repos\Dashboard_Project\Dashboard_Project\obj\Debug\net8.0-windows\Dashboard_Project.AssemblyInfo.cs
+C:\Users\CL3-PC13\source\repos\Dashboard_Project\Dashboard_Project\obj\Debug\net8.0-windows\Dashboard_Project.csproj.CoreCompileInputs.cache
+C:\Users\CL3-PC13\source\repos\Dashboard_Project\Dashboard_Project\obj\Debug\net8.0-windows\Dashboard_Project.dll
+C:\Users\CL3-PC13\source\repos\Dashboard_Project\Dashboard_Project\obj\Debug\net8.0-windows\refint\Dashboard_Project.dll
+C:\Users\CL3-PC13\source\repos\Dashboard_Project\Dashboard_Project\obj\Debug\net8.0-windows\Dashboard_Project.pdb
+C:\Users\CL3-PC13\source\repos\Dashboard_Project\Dashboard_Project\obj\Debug\net8.0-windows\Dashboard_Project.genruntimeconfig.cache
+C:\Users\CL3-PC13\source\repos\Dashboard_Project\Dashboard_Project\obj\Debug\net8.0-windows\ref\Dashboard_Project.dll
